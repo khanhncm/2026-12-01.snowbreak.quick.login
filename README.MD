@@ -1,5 +1,5 @@
 skip 10s everytime you boot the game by skipping the c4 splash logo and the flashbang health warning
-tested on global client 3.6.0.18 , standard ue4ss 4.0
+tested on global client 3.6.0.186 , standard ue4ss 4.0
 ## How to Use
 1. **Install UE4SS** Grab [RE-UE4SS](https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/UE4SS_v4.0.0.zip) and extract it into `...\Game\snowbreak\game\Game\Binaries\Win64\`
 1. **Add this mod**: Copy the `ue4ss` folder from here into that same `Win64` folder (merge/overwrite if asked)
